@@ -250,7 +250,7 @@ footer {
 
 
 
-/* 7. Mobile Styling */
+/* 9. Mobile Styling */
 /*================================*/
 
 @media (max-width: 480px) {
@@ -276,7 +276,28 @@ footer {
         padding-left: 10px;
     }
 
+    .menu-grid {
+        grid-template-columns: 1fr;
+    }
+
 }
 
 
+/* 10. Tablet Styling */
+/*================================*/
+
+@media (min-width: 481px) and (max-width: 768px) {
+
+    :root {
+        --heading-size: 42px;
+        --section-heading: 30px;
+        --page-padding: 30px;
+    }
+
+    /* Menu Grid */
+    .menu-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
 
