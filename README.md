@@ -67,6 +67,10 @@ The website was tested at:
 
 Screenshots of the responsive layouts are available in the `screenshots/` folder.
 
+## Live Demo
+
+[View Nain Bites Task 4 Live]([YOUR-LIVE-WEBSITE-LINK](https://zulqarnainchughtai-star.github.io/LogicFast-FDI-T4-nain-bites/))
+
 ## Internship Information
 
 **Organization:** LogicFast  
