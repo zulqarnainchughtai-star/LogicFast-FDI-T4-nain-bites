@@ -138,8 +138,11 @@ nav a:hover {
     font-size: 18px;
 }
 
-/* Menu button */
+/*Menu button styling */
 .hero-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
 
     min-height: 44px;
     padding: 10px 24px;
@@ -148,16 +151,11 @@ nav a:hover {
     border-radius: 5px;
 
     background-color: var(--accent);
-    
+    color: var(--neutral);
+
     font-size: 16px;
     font-weight: bold;
- 
-}
-
-.hero-button a {
-    color: var(--neutral);
     text-decoration: none;
-    cursor: pointer;
 }
 
 .hero-button:hover {
