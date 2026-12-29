@@ -11,19 +11,18 @@
     /* Website font */
     --font: Arial, Helvetica, sans-serif;
 
-    /* Text sizes */
-    --heading-size: 48px;
-    --section-heading: 32px;
+    /* Mobile text sizes */
+    --heading-size: 36px;
+    --section-heading: 28px;
     --body-size: 16px;
     --nav-size: 15px;
 
-    /* Common spacing */
+    /* Mobile spacing */
     --small-space: 10px;
-    --medium-space: 20px;
-    --large-space: 40px;
-    --section-padding: 50px;
-    --page-padding: 40px;
-
+    --medium-space: 16px;
+    --large-space: 24px;
+    --section-padding: 32px;
+    --page-padding: 25px;
 }
 
 
@@ -53,16 +52,16 @@ body {
 
 header {
     display: flex;
-    justify-content: space-between;
-    align-items: center;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: var(--small-space);
 
-    padding: var(--medium-space) var(--page-padding);
+    padding: var(--small-space) var(--page-padding);
 
     background-color: var(--primary);
     color: var(--neutral);
 
     border-bottom: 1px solid var(--accent);
-    
 }
 
 /* Restaurant name */
@@ -83,8 +82,13 @@ header .branding p {
 }
 
 /* Navigation links */
+nav {
+    width: 100%;
+}
+
 nav ul {
     display: flex;
+    flex-wrap: wrap;
     gap: var(--large-space);
 
     margin: 0;
@@ -94,6 +98,7 @@ nav ul {
 }
 
 nav a {
+
     color: var(--neutral);
 
     font-size: var(--nav-size);
@@ -101,7 +106,6 @@ nav a {
     font-weight: bold;
 }
 
-/* Link hover effect */
 nav a:hover {
     text-decoration: underline;
 }
@@ -114,7 +118,7 @@ nav a:hover {
     background-color: var(--primary);
     color: var(--neutral);
 
-    padding-bottom: 100px;
+    padding-bottom: 50px;
 }
 
 /* Main heading */
@@ -136,22 +140,24 @@ nav a:hover {
 
 /* Menu button */
 .hero-button {
-    padding: 14px 24px;
+
+    min-height: 44px;
+    padding: 10px 24px;
 
     border: none;
     border-radius: 5px;
 
     background-color: var(--accent);
-
+    
     font-size: 16px;
     font-weight: bold;
-    
-    cursor: pointer;
+ 
 }
 
 .hero-button a {
     color: var(--neutral);
     text-decoration: none;
+    cursor: pointer;
 }
 
 .hero-button:hover {
@@ -168,10 +174,10 @@ main > section {
     padding-right: var(--page-padding);
 }
 
-/* Section headings */
 main > section h2 {
     font-size: var(--section-heading);
 }
+
 
 
 /*6. Menu Section Styling*/
@@ -186,11 +192,11 @@ main > section h2 {
 /* Grid layout for menu items */
 .menu-grid {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 24px;
+    grid-template-columns: 1fr;
+    gap: var(--medium-space);
 }
 
-/* Menu Card Styling */
+/* Menu card styling */
 .menu-card {
     display: flex;
     flex-direction: column;
@@ -210,10 +216,8 @@ main > section h2 {
 }
 
 .card-bottom {
-
     margin-top: auto;
     padding-top: var(--medium-space);
-
 }
 
 
@@ -236,7 +240,7 @@ main > section h2 {
 /*================================*/
 
 footer {
-    margin-top: 100px;
+    margin-top: 50px;
 
     padding: var(--large-space);
 
@@ -245,59 +249,3 @@ footer {
 
     text-align: center;
 }
-
-
-
-
-
-/* 9. Mobile Styling */
-/*================================*/
-
-@media (max-width: 480px) {
-
-    :root {
-        --heading-size: 36px;
-        --section-heading: 28px;
-
-        --medium-space: 16px;
-        --large-space: 24px;
-
-        --section-padding: 32px;
-        --page-padding: 25px;
-    }
-
-    header {
-        display: flex;
-        flex-direction: column;
-        align-items: start;
-    }
-
-    header .logo {
-        margin-left: -5px;
-    }
-
-    .menu-grid {
-        grid-template-columns: 1fr;
-    }
-
-}
-
-
-/* 10. Tablet Styling */
-/*================================*/
-
-@media (min-width: 481px) and (max-width: 768px) {
-
-    :root {
-        --heading-size: 42px;
-        --section-heading: 30px;
-        --page-padding: 30px;
-    }
-
-    /* Menu Grid */
-    .menu-grid {
-        grid-template-columns: repeat(2, 1fr);
-    }
-
-}
-
