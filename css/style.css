@@ -56,7 +56,7 @@ header {
     justify-content: space-between;
     align-items: center;
 
-    padding: var(--medium-space) 40px;
+    padding: var(--medium-space) var(--page-padding);
 
     background-color: var(--primary);
     color: var(--neutral);
@@ -86,6 +86,9 @@ header .branding p {
 nav ul {
     display: flex;
     gap: var(--large-space);
+
+    margin: 0;
+    padding: 0;
 
     list-style: none;
 }
@@ -250,36 +253,30 @@ footer {
 /* 7. Mobile Styling */
 /*================================*/
 
-@media (max-width: 700px) {
+@media (max-width: 480px) {
 
-    /* Stacks header items on smaller screens */
+    :root {
+        --heading-size: 36px;
+        --section-heading: 28px;
+
+        --medium-space: 16px;
+        --large-space: 24px;
+
+        --section-padding: 32px;
+        --page-padding: 25px;
+    }
+
     header {
+        display: flex;
         flex-direction: column;
-        align-items: flex-start;
-        gap: var(--medium-space);
-        padding: var(--medium-space);
+        align-items: start;
     }
 
-    /* Allows navigation links to wrap */
-    nav ul {
-        flex-wrap: wrap;
-        justify-content: center;
-        gap: var(--medium-space);
-    }
-
-    /* Adjusts hero spacing */
-    #home {
-        padding: 70px var(--medium-space);
-    }
-
-    /* Reduces heading size */
-    #home h1 {
-        font-size: 36px;
-    }
-
-    /* Reduces section spacing */
-    main > section:not(#home) {
-        padding: 40px var(--medium-space);
+    nav {
+        padding-left: 10px;
     }
 
 }
+
+
+
