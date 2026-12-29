@@ -272,8 +272,8 @@ footer {
         align-items: start;
     }
 
-    nav {
-        padding-left: 10px;
+    header .logo {
+        margin-left: -5px;
     }
 
     .menu-grid {
